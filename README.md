@@ -5,13 +5,12 @@
 <h3>The Android IDE for your phone: build real APKs with Gradle, Kotlin, Jetpack Compose and C++, no PC needed</h3>
 
 <p>
-  <a href="../../releases"><img alt="Download APK" src="https://img.shields.io/badge/Download-APK-5865F2?style=for-the-badge&logo=android&logoColor=white"></a>
-  <a href="../../releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/codequeryc/AndroIDE?include_prereleases&style=for-the-badge&label=Release&color=23A55A"></a>
+  <a href="#-get-androide"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Join%20the%20beta-23A55A?style=for-the-badge&logo=googleplay&logoColor=white"></a>
+  <a href="https://t.me/androide_beta"><img alt="Telegram group" src="https://img.shields.io/badge/Telegram-Join%20the%20group-5865F2?style=for-the-badge&logo=telegram&logoColor=white"></a>
   <a href="../../stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/codequeryc/AndroIDE?style=for-the-badge&color=F0B232"></a>
 </p>
 
 <p>
-  <img alt="Downloads" src="https://img.shields.io/github/downloads/codequeryc/AndroIDE/total?style=flat-square&color=23A55A&label=downloads">
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
   <img alt="arm64-v8a" src="https://img.shields.io/badge/ABI-arm64--v8a-555?style=flat-square">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-supported-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
@@ -21,10 +20,11 @@
 </p>
 
 <p>
-  <a href="../../releases"><b>Download</b></a> ·
+  <a href="#-get-androide"><b>Get it</b></a> ·
   <a href="#-features"><b>Features</b></a> ·
   <a href="#-what-you-can-build"><b>What you can build</b></a> ·
   <a href="#-faq"><b>FAQ</b></a> ·
+  <a href="https://t.me/androide_beta"><b>Telegram</b></a> ·
   <a href="#-report-a-problem"><b>Report a problem</b></a>
 </p>
 
@@ -32,34 +32,55 @@
 
 ---
 
-**AndroIDE** is an Android IDE that runs on Android itself. Open a Gradle project, edit the code, **build the APK on your phone or tablet** and install it with one tap. It brings the Android Studio workflow to a device you already carry: no laptop, no Termux setup, no root.
+**AndroIDE** is an Android IDE that runs on Android itself. Open a Gradle project, edit the code, **build the APK on your phone or tablet** and run it with one tap. It brings the Android Studio workflow to a device you already carry: no laptop, no Termux setup, no root.
 
 It builds real projects, not toy ones: **Kotlin**, **Java**, **Jetpack Compose**, **multi-module Gradle**, **C++ with the NDK (CMake and ndk-build)**, **AIDL**, **Room with KSP**, and **product flavors**.
 
 > [!NOTE]
-> This repository only distributes the app. The source code is **not** published here.
+> AndroIDE is installed from Google Play. This repository holds its description and the list of known problems. The source code and APK files are **not** published here.
 
 ---
 
-## 📦 Download and install
+## 📦 Get AndroIDE
 
-1. Open **[Releases](../../releases)** and download the newest `AndroIDE-*.apk`.
-2. Open the file. When Android asks, allow **Install unknown apps** for your browser or file manager.
-3. Start **AndroIDE**, open a project and press **Build**.
+AndroIDE is in **closed testing on Google Play**, so Google asks you to join the testers first. It is free. Use the same Google account in all three steps:
 
-Updates install over the old version and keep your projects and settings, because every release is signed with the same key.
+1. Join the **[tester group](https://groups.google.com/g/integer-it)**.
+2. Open the **[tester page](https://play.google.com/apps/testing/com.integer.it.androide)** and tap **Become a tester**.
+3. Install **[AndroIDE from Google Play](https://play.google.com/store/apps/details?id=com.integer.it.androide)**.
 
-> [!TIP]
-> **Verify the download.** Each release lists a SHA-256 checksum. Run `sha256sum AndroIDE-*.apk` and compare.
+If Google Play says that the app is not available, wait a few minutes after step 2 and try again. Updates arrive through Google Play and keep your projects and settings.
+
+> [!IMPORTANT]
+> Google Play is the only official source. An APK from anywhere else is not from us.
 
 ## ✨ Features
 
 ### 🛠 Build Android apps on your phone
 - Build **APK files on Android** without a computer
-- Bundled **JDK 17** and **Gradle**: nothing to install or configure
+- **JDK 17** is inside the app, and AndroIDE fetches the **Gradle** version your project asks for: nothing to configure
 - Works with the **Android Gradle Plugin**, **Kotlin** and **Jetpack Compose**
 - Live **build console** with the full Gradle log
 - Finds the built APK, including **product-flavor** variants, and installs it from the app
+- **Release builds**: a signed APK or an **`.aab` bundle** for Google Play, with a keystore you create or import in the app
+
+### 📝 Editor and tools
+- Code completion, live syntax errors, go to definition and rename for Kotlin and Java
+- **XML layout preview**, and **Asset Studio** for app icons and vector drawables
+- **Git and GitHub**: commit, compare, push, update, and clone your projects
+- **Terminal**, and **Logcat** of your own app (with Shizuku)
+- **10 project templates**, from an empty activity to a C++ game, with Groovy or Kotlin build files
+
+### 🤖 AI agent (optional)
+- Describe what you want: it writes code, builds the project and fixes build errors
+- Works with **your own API key** from OpenRouter, Google AI Studio or Groq, and many models there are free
+- You see every change, and one tap takes it back
+
+### 🎓 Made for a phone
+- **Learn**: a short course that takes you to your first Jetpack Compose app
+- Light and dark themes, and code colours such as Dracula and One Dark
+- In **English, Arabic, Hindi, Indonesian, Portuguese (Brazil) and Spanish**
+- No account, no ads, no tracking
 
 ### ⚙️ Native code: C++ on Android
 - **CMake** projects: static and shared libraries, several native modules, **C++20**
@@ -98,7 +119,7 @@ Project not on the list? [Tell us](#-report-a-problem). Real projects are how th
 
 The first build is slower, because AndroIDE sets itself up once:
 
-1. It downloads the Android SDK parts your project needs.
+1. It downloads Gradle and the Android SDK parts your project needs.
 2. For native projects, it downloads the ARM64 NDK.
 3. It downloads the project's libraries from Google Maven and Maven Central.
 
@@ -126,7 +147,7 @@ Use Wi-Fi, keep the phone charging and the screen on. Later builds reuse everyth
 <details>
 <summary><b>Can I build an APK on Android without a PC?</b></summary>
 
-Yes. That is the point of AndroIDE. It runs Gradle on the phone and produces a normal debug APK that you can install right away.
+Yes. That is the point of AndroIDE. It runs Gradle on the phone and produces a normal APK that you can install right away, or a signed release for the store.
 </details>
 
 <details>
@@ -138,7 +159,7 @@ It aims to build the same Gradle projects the same way, on a phone or tablet. It
 <details>
 <summary><b>Do I need Termux, root or a computer?</b></summary>
 
-No. AndroIDE ships its own JDK and Gradle and runs as a normal app.
+No. The JDK is inside AndroIDE, it fetches Gradle and the SDK itself, and it runs as a normal app.
 </details>
 
 <details>
@@ -156,7 +177,19 @@ Yes. Kotlin, Java, Jetpack Compose, XML layouts, view binding, Room with KSP and
 <details>
 <summary><b>Is it free? Is the source code available?</b></summary>
 
-The app is free to install and use. The source code is not published; this repository only holds the APK releases.
+The app is free to install and use. The source code is not published.
+</details>
+
+<details>
+<summary><b>Why is there no APK to download here?</b></summary>
+
+So that everybody gets the real app, signed by Google Play, and every update on its own.
+</details>
+
+<details>
+<summary><b>Why does it ask for access to files and to installing apps?</b></summary>
+
+Files: your projects are in a folder on your phone. Installing apps: to put the app you built on the phone. Android shows a general warning for that permission, and it still asks you before every install. More in the [privacy policy](https://integerit.blogspot.com/p/androide-privacy-policy.html).
 </details>
 
 <details>
@@ -173,18 +206,19 @@ Downloads and one-time setup. See [Your first build](#-your-first-build).
 
 ## 🐞 Report a problem
 
-Open an **[issue](../../issues/new)** and include:
+Write in the **[Telegram group](https://t.me/androide_beta)** or open an **[issue](../../issues/new)**, and include:
 
 - Device model and Android version
-- AndroIDE version
+- AndroIDE version (at the end of Settings)
 - What you did and what you expected
 - The build log (copy it from the build console), if a build failed
+- The crash report, if AndroIDE closed. The crash page can copy it and open the group for you
 
 Logs are the most useful thing you can send.
 
 ## 🧭 Status
 
-AndroIDE is in **beta**. Releases are pre-releases named `beta-NNN`. Things change quickly, and bugs are expected.
+AndroIDE is in **beta** on Google Play. Things change quickly, and bugs are expected.
 
 ## 📄 License
 
@@ -192,4 +226,4 @@ All rights reserved. See [LICENSE](LICENSE). The app is free to install and use.
 
 ---
 
-<sub>AndroIDE is an independent project. It is not affiliated with or endorsed by Google, the Android Studio team, or the AndroidIDE open-source project. Android and Jetpack Compose are trademarks of Google LLC.</sub>
+<sub>AndroIDE is an independent project. It is not affiliated with or endorsed by Google, the Android Studio team, or the AndroidIDE open-source project. Android, Google Play and Jetpack Compose are trademarks of Google LLC.</sub>
