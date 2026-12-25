@@ -12,7 +12,7 @@
 
 <p>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white">
-  <img alt="arm64-v8a" src="https://img.shields.io/badge/ABI-arm64--v8a-555?style=flat-square">
+  <img alt="arm64-v8a and armeabi-v7a" src="https://img.shields.io/badge/ABI-arm64--v8a%20%7C%20armeabi--v7a-555?style=flat-square">
   <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-supported-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
   <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-supported-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white">
   <img alt="C++ NDK" src="https://img.shields.io/badge/C%2B%2B-CMake%20%7C%20ndk--build-00599C?style=flat-square&logo=cplusplus&logoColor=white">
@@ -66,10 +66,11 @@ If Google Play says that the app is not available, wait a few minutes after step
 
 ### 📝 Editor and tools
 - Code completion, live syntax errors, go to definition and rename for Kotlin and Java
+- **Usages**: see how often a class, function or property is used, and jump to every place
 - **XML layout preview**, and **Asset Studio** for app icons and vector drawables
 - **Git and GitHub**: commit, compare, push, update, and clone your projects
 - **Terminal**, and **Logcat** of your own app (with Shizuku)
-- **10 project templates**, from an empty activity to a C++ game, with Groovy or Kotlin build files
+- **11 project templates**, from an empty activity to a **libGDX** or C++ game, with Groovy or Kotlin build files
 
 ### 🤖 AI agent (optional)
 - Describe what you want: it writes code, builds the project and fixes build errors
@@ -79,7 +80,7 @@ If Google Play says that the app is not available, wait a few minutes after step
 ### 🎓 Made for a phone
 - **Learn**: a short course that takes you to your first Jetpack Compose app
 - Light and dark themes, and code colours such as Dracula and One Dark
-- In **English, Arabic, Hindi, Indonesian, Portuguese (Brazil) and Spanish**
+- In **English, Arabic, Hindi, Indonesian, Portuguese (Brazil), Spanish and Turkish**
 - No account, no ads, no tracking
 
 ### ⚙️ Native code: C++ on Android
@@ -104,6 +105,7 @@ These kinds of projects have been built and run on a phone with AndroIDE:
 |---|:---:|
 | Kotlin + Jetpack Compose app | ✅ |
 | Multi-module Gradle project | ✅ |
+| 2D game with libGDX, in Kotlin or Java | ✅ |
 | C++ with CMake, several native modules | ✅ |
 | C++ with ndk-build (`Android.mk`) | ✅ |
 | AIDL and a Binder service in its own process | ✅ |
@@ -130,14 +132,15 @@ Use Wi-Fi, keep the phone charging and the screen on. Later builds reuse everyth
 | | |
 |---|---|
 | **Android** | 8.0 (API 26) or newer |
-| **CPU** | 64-bit ARM (`arm64-v8a`) |
+| **CPU** | 64-bit ARM (`arm64-v8a`). 32-bit ARM (`armeabi-v7a`) works too, without C++ projects |
 | **Storage** | Several GB free: the SDK, NDK and Gradle caches add up |
 | **RAM** | 6 GB or more recommended for larger projects |
 | **Network** | Needed for the first build and for new dependencies |
 
 ## ⚠️ Known limits
 
-- Native builds target **arm64-v8a** only.
+- C++ projects need a 64-bit phone, and they are built for **arm64-v8a** only.
+- Support for 32-bit phones is new. Builds are slower there, above all release builds.
 - Tools that a Maven project downloads as x86 programs (some protobuf setups) cannot run on an ARM phone.
 - Large Kotlin projects can take an hour or more on a phone.
 - If the SDK downloads new build tools in the middle of a build, AIDL may fail once. Build again and it passes.
@@ -165,7 +168,7 @@ No. The JDK is inside AndroIDE, it fetches Gradle and the SDK itself, and it run
 <details>
 <summary><b>Can I compile C++ and use the NDK on Android?</b></summary>
 
-Yes. CMake and ndk-build projects build on the device for arm64-v8a. See [Native code](#️-native-code-c-on-android).
+Yes, on a 64-bit phone. CMake and ndk-build projects build on the device for arm64-v8a. See [Native code](#️-native-code-c-on-android).
 </details>
 
 <details>
