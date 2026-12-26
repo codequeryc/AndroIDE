@@ -67,8 +67,10 @@ If Google Play says that the app is not available, wait a few minutes after step
 ### 📝 Editor and tools
 - Code completion, live syntax errors, go to definition and rename for Kotlin and Java
 - **Usages**: see how often a class, function or property is used, and jump to every place
+- **Library manager**: search Google Maven and Maven Central, add a library, and see which ones have an update
 - **XML layout preview**, and **Asset Studio** for app icons and vector drawables
-- **Git and GitHub**: commit, compare, push, update, and clone your projects
+- **Git and GitHub**: commit, push and update, **branches**, checkout and **merge**, compare, and clone your projects
+- Open a project from a folder, a **ZIP file** or GitHub
 - **Terminal**, and **Logcat** of your own app (with Shizuku)
 - **11 project templates**, from an empty activity to a **libGDX** or C++ game, with Groovy or Kotlin build files
 
