@@ -68,11 +68,15 @@ If Google Play says that the app is not available, wait a few minutes after step
 - Code completion, live syntax errors, go to definition and rename for Kotlin and Java
 - **Usages**: see how often a class, function or property is used, and jump to every place
 - **Library manager**: search Google Maven and Maven Central, add a library, and see which ones have an update
-- **XML layout preview**, and **Asset Studio** for app icons and vector drawables
+- **Layout editor**: drag and resize widgets on the screen, set every property, and give widgets **events** with the Kotlin or Java code written for you
+- **Drawable preview** beside the code, in several sizes and when pressed
+- **Icon editor**: app icons from layers, shapes, text and SVG files, and **Asset Studio** for vector drawables
 - **Git and GitHub**: commit, push and update, **branches**, checkout and **merge**, compare, and clone your projects
 - Open a project from a folder, a **ZIP file** or GitHub
+- **Format code** for a file or a whole folder, and **find unused files** and remove them, with a backup and undo
 - **Terminal**, and **Logcat** of your own app (with Shizuku)
-- **11 project templates**, from an empty activity to a **libGDX** or C++ game, with Groovy or Kotlin build files
+- **Crash to code**: when your app crashes, see the reason in plain words and jump to the exact line (with Shizuku)
+- **12 project templates**, from an empty activity to a **Lua**, **libGDX** or C++ app, with Groovy or Kotlin build files
 
 ### 🤖 AI agent (optional)
 - Describe what you want: it writes code, builds the project and fixes build errors
@@ -108,6 +112,7 @@ These kinds of projects have been built and run on a phone with AndroIDE:
 | Kotlin + Jetpack Compose app | ✅ |
 | Multi-module Gradle project | ✅ |
 | 2D game with libGDX, in Kotlin or Java | ✅ |
+| App with rules written in Lua | ✅ |
 | C++ with CMake, several native modules | ✅ |
 | C++ with ndk-build (`Android.mk`) | ✅ |
 | AIDL and a Binder service in its own process | ✅ |
